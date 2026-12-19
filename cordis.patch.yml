@@ -1,0 +1,15 @@
+- insert:
+    - id: designcenter-2612-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      disabled: !!js 'process.platform !== "win32" || !process.env.UGII_BASE_DIR || !process.env.UGII_BASE_DIR.trim()'
+      config:
+        serverName: designcenter
+        transport: stdio
+        command: !!js 'process.env.UGII_BASE_DIR.replace(/[\\\\/]+$/, "") + "/UGII/dcmcpserver/DcMcpServer.exe"'
+        env:
+          MCP_SERVER: designcenter
+          DC_TOOL_TIMEOUT: '60'
+        startupTimeoutMs: 20000
+        toolCallTimeoutMs: 70000
+        failOnStartupError: false
+        toolLoading: on-demand
