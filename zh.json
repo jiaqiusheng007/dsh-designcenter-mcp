@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Designcenter 2612 MCP 连接器",
+    "description": "将 DSH 连接到 Windows 上西门子 Designcenter 2612 自带的 MCP 服务。需要正确设置 UGII_BASE_DIR，并在 Designcenter 中启动 MCP 服务。工具权限由 Designcenter 控制。"
+  }
+}

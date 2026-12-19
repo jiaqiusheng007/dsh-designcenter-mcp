@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Designcenter 2612 MCP connector",
+    "description": "Connects DSH to the Siemens Designcenter 2612 MCP server on Windows. Set UGII_BASE_DIR and start MCP in Designcenter. Designcenter controls tool permissions."
+  }
+}
