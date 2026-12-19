@@ -14,8 +14,10 @@
    ```
 
 3. 在 Designcenter 2612 中启动 MCP 服务。如修改了 Designcenter 的 MCP 首选项，请按软件提示重启。只授予所需权限，建议先用非敏感的示例零件。
-4. 下载 Release 的 `.tgz`，在 DSH「插件 → 添加插件」选择该本地包的绝对路径；也可以将包解压后安装包含 `package.json` 的目录。解压安装时不要移走该目录。
+4. 下载 Release 的 `.tgz`，在 DSH「插件 → 添加插件」选择该本地包的绝对路径。请不要解压后安装仓库网页上传的源码文件。
 5. 打开 DSH 新会话，请它加载 Designcenter 工具，并仅查询当前工作零件的名称，不执行修改。如果工具缺失，检查插件是否启用、DSH 是否继承了正确的 `UGII_BASE_DIR`，以及 Designcenter 的 MCP 服务是否已启动。避免与另一个使用 `designcenter` 命名空间的 MCP 连接同时启用。
+
+也可以从源码目录安装：将所有源码文件下载或克隆到同一目录，保留 `locale/en.json` 与 `locale/zh.json` 路径，再将含 `package.json` 的根目录加入 DSH 插件。GitHub 网页视图不保证保留文件夹结构，请优先使用 Release 压缩包。
 
 ## 权限与数据
 
