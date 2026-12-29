@@ -1,11 +1,11 @@
 {
   "name": "@jiaqiusheng007/dsh-designcenter-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": false,
   "description": "Connect DeepSeek Harness to Siemens Designcenter 2612's local MCP server on Windows.",
   "license": "MIT",
   "engines": {
-    "dsh": "^0.3.0-rc.2"
+    "dsh": "^0.3.0-rc.2 || ^0.4.0-rc.1"
   },
   "repository": {
     "type": "git",
